@@ -1,0 +1,123 @@
+/* Merchandising Division Styles */
+.network-division {
+    background: #000000;
+    min-height: 100vh; 
+    width: 100vw;       
+    padding: 2rem 0;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    overflow: auto; 
+    margin: 0 auto;   
+        padding-top: 100px;
+  }
+  .network-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: rgba(18, 18, 18, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 0 auto;
+    box-sizing: border-box;
+    height: 80px; 
+  }
+  .network-nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+  }
+  .network-nav:hover {
+    background: rgba(18, 18, 18, 0.95);
+    cursor: pointer;
+
+  }
+  .network-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  .network-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #ff0000;
+  }
+  
+  .expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  .expertise-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .expertise-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 15px rgba(255, 0, 0, 0.1);
+  }
+  
+  .expertise-title {
+    color: #ff0000;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  @media (max-width: 768px) {
+    .merchandising-title {
+      font-size: 2rem;
+    }
+    
+    .expertise-grid,
+    .process-steps {
+      grid-template-columns: 1fr;
+    }
+  }
